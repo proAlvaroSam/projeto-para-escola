@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ouvidoria Estudantil</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <h1>Ouvidoria Estudantil Online</h1>
+    <p>Sua voz vira acao: denuncias, duvidas e sugestoes da escola em um so lugar.</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Enviar relato</h2>
+      <form id="report-form">
+        <label for="category">Categoria</label>
+        <select id="category" required>
+          <option value="">Selecione...</option>
+          <option value="Denuncia">Denuncia</option>
+          <option value="Duvida">Duvida</option>
+          <option value="Sugestao">Sugestao</option>
+          <option value="Elogio">Elogio</option>
+        </select>
+
+        <label for="description">Descricao</label>
+        <textarea id="description" rows="5" placeholder="Explique seu relato..." required></textarea>
+
+        <label for="location">Local / Turma / Turno (opcional)</label>
+        <input type="text" id="location" placeholder="Ex: Patio, 2 ano B, manha">
+
+        <div class="inline">
+          <input type="checkbox" id="anonymous" checked>
+          <label for="anonymous">Enviar anonimamente</label>
+        </div>
+
+        <div id="identified-fields" class="hidden">
+          <label for="student-name">Nome</label>
+          <input type="text" id="student-name" placeholder="Seu nome">
+
+          <label for="contact">Contato</label>
+          <input type="text" id="contact" placeholder="Email, telefone ou Instagram">
+        </div>
+
+        <div class="inline">
+          <input type="checkbox" id="terms" required>
+          <label for="terms">Concordo com o uso responsavel do canal.</label>
+        </div>
+
+        <button type="submit">Enviar relato</button>
+      </form>
+      <div id="submit-result" class="result hidden"></div>
+    </section>
+
+    <section class="card">
+      <h2>Acompanhar protocolo</h2>
+      <form id="track-form">
+        <label for="protocol">Numero do protocolo</label>
+        <input type="text" id="protocol" placeholder="Ex: OUV-20260419-1234" required>
+        <button type="submit">Consultar</button>
+      </form>
+      <div id="track-result" class="result hidden"></div>
+    </section>
+
+    <section class="card">
+      <h2>Regras do canal</h2>
+      <ul>
+        <li>Use linguagem respeitosa e objetiva.</li>
+        <li>Evite expor nomes completos de colegas.</li>
+        <li>Relatos sensiveis serao tratados com sigilo.</li>
+        <li>Prazo sugerido de resposta: ate 7 dias uteis.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <small>Projeto da Chapa do Gremio - Ouvidoria Estudantil</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
